@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#071b20">
+<title>Survival Island 3D</title>
+</head>
+<body>
+<div id="game"></div>
+<div id="loading"><div class="loader"></div><strong>SURVIVAL ISLAND 3D</strong><small>Preparing the world...</small></div>
+<div id="hud">
+  <div class="topbar"><div class="brand">SURVIVAL <b>ISLAND 3D</b></div>
+    <div class="stats"><span id="health">❤ 100</span><span id="hunger">🍖 100</span><span id="thirst">💧 100</span></div>
+  </div>
+  <div class="info"><div id="mission">Mission: Explore the island</div><div id="location">Main Island</div><div id="inventory">Wood 0 · Stone 0 · Food 0</div></div>
+  <div id="message"></div>
+  <div class="controls">
+    <div id="joystick"><div id="stick"></div></div>
+    <div class="right-controls">
+      <button id="cameraBtn">CAMERA</button><button id="jumpBtn">JUMP</button>
+      <button id="interactBtn">INTERACT</button><button id="boatBtn">BOAT</button>
+      <button id="craftBtn">CRAFT</button><button id="saveBtn">SAVE</button>
+    </div>
+  </div>
+  <div id="hint">Joystick: move · Drag right side: look · INTERACT: gather / use</div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

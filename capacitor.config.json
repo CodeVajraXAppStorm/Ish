@@ -1,0 +1,6 @@
+{
+  "appId": "com.survivalisland.game",
+  "appName": "Survival Island 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
